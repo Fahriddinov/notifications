@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+<body>
+
+    <button id="succes" class="btn btn-primary">Obuna bo'lish</button>
+    <button id="error" class="btn btn-error">Hato</button></button>
+    <button id="warning" class="btn btn-warning">Hafsizlik saqlash</button></button>
+    <button id="info" class="btn btn-info">Info</button>
+
+    <div id="notification" class="toast toast-top translate-x-[200%] transition-all duration-1000">
+        <div class="alert alert-success">
+          <span>Obuna bo'ldingiz</span>
+        </div>
+      </div>
+
+      <div id="notification2" class="toast toast-middle translate-x-[200%] transition-all duration-1000">
+        <div class="alert alert-error">
+          <span>Hatolik ketti</span>
+        </div>
+      </div>
+
+      <div id="notification3" class="toast toast-bottom translate-x-[200%] transition-all duration-1000">
+        <div class="alert alert-warning">
+          <span>Hafsizlik saqlandi</span>
+        </div>
+      </div>
+
+      <div id="notification4" class="toast toast-start translate-x-[-200%] transition-all duration-1000">
+        <div class="alert alert-info">
+          <span>Information shuyerda</span>
+        </div>
+      </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
